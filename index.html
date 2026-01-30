@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma passion en image</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <h1>Ma passion</h1>
+  <ul>
+    <li><a href="#img1">Drone FPV</a></li>
+    <li><a href="#img2">Pourquoi le FPV</a></li>
+    <li><a href="#img3">Les vidéos</a></li>
+        <li><a href="#img3">La communauté</a></li>
+    <li><a href="#formulaire">Ajout d'images</a></li>
+        <!-- <li><a href="#formulaire">Mentions légales</a></li> -->
+  </ul>
+</nav>
+
+<h1 class="titre"><em>Ma passion en image</em></h1>
+
+<section class="bloc" id="img1">
+  <div class="texte">
+    <h2>Drone FPV</h2>
+    <p>Je pratique le drone FPV depuis 7 ans. C’est une passion qui me permet de réaliser des images dynamiques et immersives, avec des points de vue originaux. J’accorde une grande importance au pilotage, à la précision et à la maîtrise de la vitesse. Chaque vol est pour moi une manière de mettre une histoire en images.</p>
+  </div>
+  <img class="zoomable" src="kayou.jpg" alt="Drone à côté d'une piscine">
+</section>
+
+<section class="bloc reverse" id="img2">
+  <div class="texte">
+    <h2>Pourquoi le FPV ?</h2>
+    <p>Le FPV me plaît pour la vitesse et les sensations qu’aucun autre type de drone ne peut offrir. Chaque vol est une expérience intense, où la précision du pilotage et la liberté de mouvement permettent de créer des images immersives. C’est avant tout une passion qui me fait vivre le vol comme une véritable aventure.</p>
+  </div>
+  <img class="zoomable" src="kayourose1.jpg" alt="Drone FPV dont l'assemblage vient d'être terminé ">
+</section>
+
+<section class="bloc" id="img3">
+  <div class="texte">
+    <h2>Les vidéos</h2>
+    <p>Sur ma chaîne YouTube Thoms FPV, je partage mes vols en drone FPV à travers des images dynamiques et immersives. Mes vidéos mettent en valeur le mouvement, la vitesse et des points de vue originaux. Chacune reflète ma passion et ma manière de piloter.</p>
+  </div>
+  <img class="zoomable" src="spad.png" alt="Drone FPV en vol qui filme un avion radiocommandé">
+</section>
+
+<section class="bloc reverse" id="img2">
+  <div class="texte">
+    <h2>La communauté !</h2>
+    <p>Le FPV ne se résume pas seulement aux images ou aux sensations de vol. C’est aussi l’occasion de rencontrer d’autres passionnés, de voler ensemble et de créer de vraies amitiés. Chaque session permet d’échanger des conseils, de progresser et de partager pleinement l’esprit de la communauté FPV, au-delà du simple pilotage.</p>
+  </div>
+  <img class="zoomable" src="racewhoop.png" alt="Drone FPV en vol qui filme un autre drone">
+</section>
+
+<!-- <iframe width="560" height="315" class="video" src="https://www.youtube.com/embed/n6hGqKIXyK8?si=GDNu3DLmNOdIhASE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
+
+<div class="popup" id="popup">
+  <span class="close">&times;</span>
+  <img id="popup-img">
+</div>
+
+<section id="formulaire">
+  <h1>Ajout d'images :</h1>
+
+  <form id="contribution-form">
+    <div class="field">
+      <label for="nom">Nom*</label>
+      <input type="text" id="nom" placeholder="Nom">
+    </div>
+
+    <div class="field">
+      <label for="prenom">Prénom*</label>
+      <input type="text" id="prenom" placeholder="Prénom">
+    </div>
+
+    <div class="field">
+      <label for="lien">Lien de l’image*</label>
+      <input type="url" id="lien" placeholder="Votre lien">
+    </div>
+
+    <div class="field">
+      <label for="description">Description</label>
+      <textarea id="description" placeholder="Décrire votre image"></textarea>
+    </div>
+
+    <button type="button">ENVOYER</button>
+  </form>
+</section>
+
+<h1>Mentions légales :</h1>
+<p class="mentions">Mentions légales
+Éditeur du site
+Le présent site est édité par :
+Thomas FERREIRA
+Site internet gratuit à but pédagogique, sans activité commerciale.
+Adresse : [2 Allée du temps perdu Bussy-Saint-Georges 77600]
+Adresse e-mail : [thomas.fer@free.fr]
+Hébergement
+Le site est hébergé par :
+o2switch
+Adresse : Chemin des Pardiaux, 63000 Clermont-Ferrand, France
+Téléphone : 04 44 44 60 40
+Propriété intellectuelle
+L’ensemble des contenus présents sur ce site (textes, images, photographies, éléments graphiques, etc.) est la propriété exclusive de Thomas FERREIRA.
+Toutes les photographies utilisées sur le site sont des créations personnelles.
+Toute reproduction, représentation, modification ou adaptation, totale ou partielle, est interdite sans autorisation préalable.
+Données personnelles
+Ce site à but pédagogique ne collecte aucune donnée personnelle des visiteurs.
+Aucun formulaire, inscription ou système de suivi n’est mis en place.
+Cookies
+Le site n’utilise aucun cookie de suivi, de publicité ou de mesure d’audience.
+Responsabilité
+Ce site est un projet pédagogique. Les informations diffusées le sont à titre informatif et ne sauraient engager la responsabilité de l’éditeur.
+</p>
+
+<script src="script.js"></script>
+</body>
+</html>
